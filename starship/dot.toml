@@ -1,4 +1,7 @@
-exclude = ["dot.toml", "fedora.sh"]
+exclude = ["dot.toml", "fedora.sh", "cachyos.sh"]
 
 [fedora]
 script = "fedora.sh"
+
+[cachyos]
+script = "cachyos.sh"

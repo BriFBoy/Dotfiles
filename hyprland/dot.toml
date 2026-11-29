@@ -1,5 +1,8 @@
-exclude = ["dot.toml", "fedora.sh"]
+exclude = ["dot.toml", "fedora.sh", "cachyos.sh"]
 depends_on = ["pywal"]
 
 [fedora]
 script = "fedora.sh"
+
+[cachyos]
+script = "cachyos.sh"
