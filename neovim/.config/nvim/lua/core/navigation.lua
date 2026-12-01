@@ -16,6 +16,10 @@ oil.setup({
 		h = { "actions.parent", mode = "n" },
 		["l"] = "actions.select",
 	},
+	view_options = {
+		show_hidden = true,
+		is_always_hidden = function(name) return name == ".." or name == ".git" end,
+	},
 })
 
 vim.keymap.set("n", "<leader>ee", oil.open, { desc = "Open File Explorer" })
