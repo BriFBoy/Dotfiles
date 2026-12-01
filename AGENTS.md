@@ -41,7 +41,7 @@ root configures the project. Run doty from the repo root.
   and must be idempotent** (safe to re-run). Hooks install the app with the
   distro's package manager (repo specifics live in the hook itself) or the
   official installer script (mise, opencode); `uninstall` reverses that, except
-  core packages (bash/git/tmux) which are left installed.
+  core packages (bash/git) which are left installed.
 - **`doty.toml`** (root): `[packages] conflict = "backup"` plus (later)
   `[bundles]` — named groups for `doty bundle install <name>`.
 

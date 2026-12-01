@@ -4,7 +4,7 @@ install() {
 }
 
 uninstall() {
-  :
+  sudo dnf -y remove tmux
 }
 
 if [ "$1" = "install" ]; then
