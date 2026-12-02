@@ -19,7 +19,9 @@ function fish_greeting
 end
 
 # Sources the Pywal colors
-source ~/.cache/wal/colors.fish
+if test -f ~/.cache/wal/colors.fish
+    source ~/.cache/wal/colors.fish
+end
 
 # Custom keybinds
 bind \cy accept-autosuggestion
@@ -60,10 +62,13 @@ starship init fish | source
 enable_transience
 
 # opencode
-fish_add_path /home/brian/.opencode/bin
+fish_add_path $HOME/.opencode/bin
 
-fish_add_path /home/brian/.spicetify
+fish_add_path $HOME/.spicetify
 
 # Added by get-aspire-cli.sh
 fish_add_path $HOME/.aspire/bin
-/home/brian/.local/bin/mise activate fish | source
+
+if type -q mise
+    mise activate fish | source
+end

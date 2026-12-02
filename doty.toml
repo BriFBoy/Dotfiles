@@ -20,6 +20,12 @@ hyprland = [
   "yazi",
   "fastfetch",
 ]
+shell = [
+  "fish",
+  "starship",
+  "fastfetch",
+  "eza",
+]
 dev = [
   "git",
   "neovim",
