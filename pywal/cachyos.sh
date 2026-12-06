@@ -1,6 +1,6 @@
 #!/bin/sh
 install() {
-  sudo pacman -S --noconfirm python-pipx
+  sudo pacman -S --noconfirm python-pipx imagemagick 
   pipx install pywal16
   pipx install pywalfox
 }

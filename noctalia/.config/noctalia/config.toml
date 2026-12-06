@@ -63,7 +63,7 @@ color_2 = "secondary"
 show_when_idle = true
 
 [hooks]
-wallpaper_changed = "wal -i $NOCTALIA_WALLPAPER_PATH"
+wallpaper_changed = "wal -i \"$NOCTALIA_WALLPAPER_PATH\""
 
 [idle]
 behavior_order = ["lock", "screen-off", "lock-and-suspend"]

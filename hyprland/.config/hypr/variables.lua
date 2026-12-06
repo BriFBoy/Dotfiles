@@ -1,7 +1,7 @@
 -- System-specific settings — edit this file when moving to a new machine.
 
 -- Apps
-TERMINAL = "ghostty"
+TERMINAL = "alacritty"
 BROWSER = "firefox"
 FILE_MANAGER = "dolphin"
 SCREENSHOT = "flameshot gui"
