@@ -2,131 +2,115 @@
   "plugins": {
     "LuaSnip": {
       "rev": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24",
-      "src": "git@github.com:L3MON4D3/LuaSnip"
+      "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "blink.cmp": {
-      "rev": "61ffe3e9cedb59eac31484248a1de6a0e37f8d21",
-      "src": "git@github.com:saghen/blink.cmp"
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
+      "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "c8fdc12c8a2fab6cf786dd7141a283f8079f902b",
-      "src": "git@github.com:saghen/blink.lib"
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
+      "src": "https://github.com/saghen/blink.lib"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
-      "src": "git@github.com:stevearc/conform.nvim"
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "src": "https://github.com/stevearc/conform.nvim"
     },
     "friendly-snippets": {
-      "rev": "6cd7280adead7f586db6fccbd15d2cac7e2188b9",
-      "src": "git@github.com:rafamadriz/friendly-snippets"
+      "rev": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
+      "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "fzf-lua": {
-      "rev": "05e44d38de0a79c11fba5f7bf8138791b1dbdd1e",
-      "src": "git@github.com:ibhagwan/fzf-lua"
+      "rev": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf",
+      "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "5be654f2232c10ddcad19c1607a67b6b4b78fc29",
-      "src": "git@github.com:lewis6991/gitsigns.nvim"
+      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
+      "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "lualine.nvim": {
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
-      "src": "git@github.com:nvim-lualine/lualine.nvim"
+      "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "mason-nvim-dap.nvim": {
       "rev": "9a10e096703966335bd5c46c8c875d5b0690dade",
-      "src": "git@github.com:jay-babu/mason-nvim-dap.nvim"
+      "src": "https://github.com/jay-babu/mason-nvim-dap.nvim"
     },
     "mason.nvim": {
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
-      "src": "git@github.com:mason-org/mason.nvim"
+      "src": "https://github.com/mason-org/mason.nvim"
     },
     "neogen": {
       "rev": "23e7e9f883d01289ebd90e98025acc860ea26366",
       "src": "https://github.com/danymat/neogen"
     },
     "neopywal.nvim": {
-      "rev": "95425eea6411eebc17c2fcdc46d1c45e57d99205",
-      "src": "git@github.com:RedsXDD/neopywal.nvim"
-    },
-    "nui.nvim": {
-      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
-      "src": "git@github.com:MunifTanjim/nui.nvim"
+      "rev": "acbd8e17d7faf1744ba8208b29eeca3153735e2f",
+      "src": "https://github.com/RedsXDD/neopywal.nvim"
     },
     "nvim-autopairs": {
-      "rev": "430522f95fe4fb7c511ec64f8c1a90cc6a66c05c",
-      "src": "git@github.com:windwp/nvim-autopairs"
+      "rev": "3172f40c16563db871a58f20d205c710ad782311",
+      "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-dap": {
-      "rev": "9e848e09a697ee95302a3ef2dd43fd6eb709e570",
-      "src": "git@github.com:mfussenegger/nvim-dap"
+      "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+      "src": "https://github.com/mfussenegger/nvim-dap"
     },
     "nvim-dap-ui": {
       "rev": "cc9dd33aade7f20bae414d0cba163bc60d4d4b43",
-      "src": "git@github.com:rcarriga/nvim-dap-ui"
+      "src": "https://github.com/rcarriga/nvim-dap-ui"
     },
     "nvim-dap-virtual-text": {
       "rev": "fbdb48c2ed45f4a8293d0d483f7730d24467ccb6",
       "src": "https://github.com/theHamsta/nvim-dap-virtual-text"
-    },
-    "nvim-java": {
-      "rev": "9e8b842ea9eff3ebf25fb7360908ed4d4f87c56a",
-      "src": "git@github.com:nvim-java/nvim-java"
     },
     "nvim-jdtls": {
       "rev": "6e9d953f0b82bccdb834cfde0e893f3119c22592",
       "src": "https://github.com/mfussenegger/nvim-jdtls"
     },
     "nvim-lint": {
-      "rev": "3d55c8f67c6ae5c15e1042571e107c7a3d5c5f4e",
-      "src": "git@github.com:mfussenegger/nvim-lint"
+      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
+      "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "bbe6b383a1e85d3a84b54a43f7d9d83567c150cb",
-      "src": "git@github.com:neovim/nvim-lspconfig"
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
+      "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
       "rev": "edcc181a875301dd21840189aa2f2f9ad69fc172",
-      "src": "git@github.com:nvim-neotest/nvim-nio"
+      "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-ts-autotag": {
-      "rev": "88c1453db4ba7dd24131086fe51fdf74e587d275",
-      "src": "git@github.com:windwp/nvim-ts-autotag"
+      "rev": "d7220b55e16ed3c04e88086256def5d282429493",
+      "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "5f032a85be210cd1c6ac98861eb3b187ff3bd5eb",
-      "src": "git@github.com:nvim-tree/nvim-web-devicons"
+      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+      "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oil.nvim": {
-      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
-      "src": "git@github.com:stevearc/oil.nvim"
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
+      "src": "https://github.com/stevearc/oil.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "640a3ec6d538bad17c328be373c7cad0293d9589",
-      "src": "git@github.com:MeanderingProgrammer/render-markdown.nvim"
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
+      "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "roslyn.nvim": {
-      "rev": "de9a98d61ed3fd01b5016eea5fe9e32f1a4c7cfb",
-      "src": "git@github.com:seblyng/roslyn.nvim"
+      "rev": "13103877cd3adcc395e80740fa5de104457eb22b",
+      "src": "https://github.com/seblyng/roslyn.nvim"
     },
     "rustaceanvim": {
-      "rev": "8e5a9c3eaff437b3f987b9abd9403dfed324529d",
-      "src": "git@github.com:mrcjkb/rustaceanvim"
-    },
-    "snacks": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
-      "src": "git@github.com:folke/snacks.nvim"
+      "rev": "280c3eceb0c37987fa72bbc3aa74665839480a6b",
+      "src": "https://github.com/mrcjkb/rustaceanvim"
     },
     "spring-boot.nvim": {
-      "rev": "eea95b752bceb6ca410b3e2d87a1a02d08bd61a6",
-      "src": "git@github.com:JavaHello/spring-boot.nvim"
-    },
-    "tree-sitter-manager": {
-      "rev": "023590c8f068788a0513a4409bf37ff7f9d1deff",
-      "src": "git@github.com:romus204/tree-sitter-manager.nvim"
+      "rev": "9880be48170a21d97444b1eba75853fd3bad33c3",
+      "src": "https://github.com/JavaHello/spring-boot.nvim"
     },
     "tree-sitter-manager.nvim": {
-      "rev": "023590c8f068788a0513a4409bf37ff7f9d1deff",
-      "src": "git@github.com:romus204/tree-sitter-manager.nvim"
+      "rev": "81d83444d3ad56f613b70510a54313b44963a868",
+      "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     }
   }
 }

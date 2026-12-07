@@ -1,116 +1,108 @@
 {
-  "$schema": "https://opencode.ai/config.json",
-  "permissions": [
-    {
-      "action": "websearch",
-      "resource": "*",
-      "effect": "allow"
-    }
-  ],
-  "experimental": {
-    "policies": [
-      {
-        "effect": "deny",
-        "action": "provider.use",
-        "resource": "*"
-      },
-      {
-        "effect": "allow",
-        "action": "provider.use",
-        "resource": "llama.cpp"
-      },
-      {
-        "effect": "allow",
-        "action": "provider.use",
-        "resource": "strata"
-      },
-      {
-        "effect": "allow",
-        "action": "provider.use",
-        "resource": "github-copilot"
-      }
-    ]
-  },
-  "providers": {
-    "llama.cpp": {
-      "name": "llama serve (local)",
-      "package": "aisdk:@ai-sdk/openai-compatible",
-      "settings": {
-        "baseURL": "http://127.0.0.1:8090/v1",
-        "apiKey": "{env:LLAMA_API_KEY}"
-      },
-      "models": {
-        "unsloth/Qwen3.8-27B-GGUF:UD-IQ3_XXS": {
-          "name": "Qwen3.8-27B (UD-IQ3_XXS)",
-          "limit": {
-            "context": 200000,
-            "output": 16384
-          }
-        }
-      }
-    },
-    "strata": {
-      "package": "@opencode/ai/providers/openai-compatible",
-      "name": "Strata (local)",
-      "settings": {
-        "baseURL": "http://127.0.0.1:8080/v1",
-        "apiKey": "strata-local"
-      },
-      "models": {
-        "qwen4-35b-a3b-ud-q6_k_xl": {
-          "name": "Qwen4-35B-A3B (Strata, local)",
-          "type": "chat",
-          "capabilities": {
-            "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ],
-            "reasoning": {
-              "supported": true,
-              "effort": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "toggle": true
-            }
-          },
-          "compatibility": {
-            "reasoningField": "reasoning_content"
-          },
-          "variants": [
-            {
-              "id": "low",
-              "settings": {
-                "reasoningEffort": "low"
-              },
-              "body": {
-                "reasoning_budget_tokens": 2048
-              }
-            },
-            {
-              "id": "none",
-              "body": {
-                "reasoning_effort": "none"
-              }
-            },
-            {
-              "id": "budget",
-              "body": {
-                "reasoning_budget_tokens": 4096
-              }
-            }
-          ],
-          "limit": {
-            "context": 131072,
-            "input": 126976,
-            "output": 16384
-          }
-        }
-      }
-    }
-  }
+	"$schema": "https://opencode.ai/config.json",
+	"permissions": [
+		{
+			"action": "websearch",
+			"resource": "*",
+			"effect": "allow"
+		}
+	],
+	"experimental": {
+		"policies": [
+			{
+				"effect": "deny",
+				"action": "provider.use",
+				"resource": "*"
+			},
+			{
+				"effect": "allow",
+				"action": "provider.use",
+				"resource": "llama.cpp"
+			},
+			{
+				"effect": "allow",
+				"action": "provider.use",
+				"resource": "strata"
+			},
+			{
+				"effect": "allow",
+				"action": "provider.use",
+				"resource": "github-copilot"
+			}
+		]
+	},
+	"providers": {
+		"llama.cpp": {
+			"name": "llama serve (local)",
+			"package": "aisdk:@ai-sdk/openai-compatible",
+			"settings": {
+				"baseURL": "http://127.0.0.1:8090/v1",
+				"apiKey": "{env:LLAMA_API_KEY}"
+			},
+			"models": {
+				"unsloth/Qwen3.8-27B-GGUF:UD-IQ3_XXS": {
+					"name": "Qwen3.8-27B (UD-IQ3_XXS)",
+					"limit": {
+						"context": 200000,
+						"output": 16384
+					}
+				}
+			}
+		},
+		"strata": {
+			"package": "@opencode/ai/providers/openai-compatible",
+			"name": "Strata (local)",
+			"settings": {
+				"baseURL": "http://127.0.0.1:8080/v1",
+				"apiKey": "strata-local"
+			},
+			"models": {
+				"qwen4-35b-a3b-ud-q6_k_xl": {
+					"name": "Qwen4-35B-A3B (Strata, local)",
+					"type": "chat",
+					"capabilities": {
+						"tools": true,
+						"input": ["text"],
+						"output": ["text"],
+						"reasoning": {
+							"supported": true,
+							"effort": ["low", "medium", "high"],
+							"toggle": true
+						}
+					},
+					"compatibility": {
+						"reasoningField": "reasoning_content"
+					},
+					"variants": [
+						{
+							"id": "low",
+							"settings": {
+								"reasoningEffort": "low"
+							},
+							"body": {
+								"reasoning_budget_tokens": 2048
+							}
+						},
+						{
+							"id": "none",
+							"body": {
+								"reasoning_effort": "none"
+							}
+						},
+						{
+							"id": "budget",
+							"body": {
+								"reasoning_budget_tokens": 4096
+							}
+						}
+					],
+					"limit": {
+						"context": 262144,
+						"input": 258048,
+						"output": 32768
+					}
+				}
+			}
+		}
+	}
 }

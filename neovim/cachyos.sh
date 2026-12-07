@@ -1,6 +1,6 @@
 #!/bin/sh
 install() {
-  sudo pacman -S --needed --noconfirm neovim
+  sudo pacman -S --needed --noconfirm neovim tree-sitter-cli
 }
 
 uninstall() {
