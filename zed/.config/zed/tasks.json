@@ -1,0 +1,12 @@
+// Global Zed tasks (~/.config/zed/tasks.json) — available in every project.
+// Spawn with the task modal (alt-shift-t) or `space r t` in keymap.json;
+// rerun the last one with ctrl-shift-r. Tasks run in the integrated terminal;
+// `aspire run` discovers the AppHost from the project root (cwd default) and
+// stays attached — Ctrl+C in the terminal tab stops it.
+[
+  {
+    "label": "Aspire: run AppHost",
+    "command": "aspire run",
+    "reveal": "no_focus"
+  }
+]

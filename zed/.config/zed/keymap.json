@@ -34,6 +34,10 @@
       "space c d": "diagnostics::Deploy",
       "space c D": "diagnostics::Deploy",
 
+      // Tasks (tasks.json): bare task::Spawn opens the task picker; passing
+      // a task_name argument would run that task directly instead.
+      "space r t": "task::Spawn",
+
       // Symbols (lsp.lua)
       "space d s": "outline::Toggle",
       "space w s": "project_symbols::Toggle",
@@ -69,7 +73,8 @@
     "context": "!Editor && !Terminal",
     "bindings": {
       "space f": null,
-      "space f f": "file_finder::Toggle"
+      "space f f": "file_finder::Toggle",
+      "space r t": "task::Spawn"
     }
   },
   {
