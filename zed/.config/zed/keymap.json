@@ -1,0 +1,87 @@
+// Zed keymap — ported from the neovim config (lua/core/keymaps.lua,
+// navigation.lua, lsp.lua, dap.lua, docgen.lua). Leader is space, like nvim.
+//
+// Note: plain `space` stays vim's WrappingRight — Zed waits ~1s after a
+// prefix key; if the next key doesn't extend one of the chords below, the
+// fallback fires. Not ported (no Zed equivalent): recent files, centered
+// C-d/C-u scrolling, insert-mode C-k signature help, helptags/commands,
+// neogen doc generation.
+[
+  {
+    "context": "Editor && vim_mode == normal && !menu",
+    "bindings": {
+      // fzf-lua pickers (navigation.lua)
+      "space f f": "file_finder::Toggle",
+      "space f g": "project_search::ToggleFocus",
+
+      // oil.nvim file explorer (Toggle: opens/focuses the panel, or closes
+      // it when already focused — ToggleFocus would never close it)
+      "space e e": "project_panel::Toggle",
+
+      // LSP navigation (lsp.lua). `gd` and `K` are already Zed defaults
+      // (g d / shift-k), so they need no binding. These three override
+      // Zed built-ins: g i (InsertAtPrevious), g t (GoToTab) and the
+      // g r ... family (bare g r now finds references; g r t etc. still
+      // work after the 1s prefix wait).
+      "g i": "editor::GoToImplementation",
+      "g t": "editor::GoToTypeDefinition",
+      "g r": "editor::FindAllReferences",
+
+      // Code actions & edits (lsp.lua)
+      "space r n": "editor::Rename",
+      "space c a": "editor::ToggleCodeActions",
+      // Zed only has a project-wide diagnostics panel; both chords open it
+      "space c d": "diagnostics::Deploy",
+      "space c D": "diagnostics::Deploy",
+
+      // Symbols (lsp.lua)
+      "space d s": "outline::Toggle",
+      "space w s": "project_symbols::Toggle",
+
+      // Debugging (dap.lua)
+      "space d b": "editor::ToggleBreakpoint",
+      "space d c": "debugger::Continue",
+      "space d o": "debugger::StepOver",
+      "space d i": "debugger::StepInto",
+      "space d u": "debug_panel::ToggleFocus",
+
+      // Window navigation (keymaps.lua)
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight",
+
+      // Buffers (keymaps.lua). CloseWindow is the closest Zed gets to :qa
+      "space W": "workspace::SaveAll",
+      "space q q": "workspace::CloseWindow"
+    }
+  },
+  {
+    // <leader>ca is normal + visual in nvim
+    "context": "Editor && vim_mode == visual && !menu",
+    "bindings": {
+      "space c a": "editor::ToggleCodeActions"
+    }
+  },
+  {
+    // Mirror the in-editor chord when no file is open (home screen, panels):
+    // Zed's vim.json binds single-stroke "space f" to the file finder there.
+    "context": "!Editor && !Terminal",
+    "bindings": {
+      "space f": null,
+      "space f f": "file_finder::Toggle"
+    }
+  },
+  {
+    // oil.nvim style: l opens a file / toggles a directory, like <CR>.
+    // Overrides vim.json's l = ExpandSelectedEntry; dirs still expand/collapse
+    // (better than expand-only), and `right` keeps the expand-only action.
+    // space e e here closes the tree from inside it (the editor-context
+    // binding can't fire once focus moved into the panel) — nvim-tree style.
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "space e e": "project_panel::Toggle",
+      "l": "project_panel::OpenPermanent"
+    }
+  }
+]

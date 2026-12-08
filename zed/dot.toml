@@ -1,0 +1,4 @@
+exclude = ["dot.toml", "cachyos.sh"]
+
+[cachyos]
+script = "cachyos.sh"

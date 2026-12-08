@@ -4,8 +4,8 @@ fzf_lua.setup({
 })
 
 -- fzf-lua Keymaps
-vim.keymap.set("n", "ff", fzf_lua.files, { desc = "Find files" })
-vim.keymap.set("n", "fg", fzf_lua.live_grep, { desc = "Live grep" })
+vim.keymap.set("n", "<leader>ff", fzf_lua.files, { desc = "Find files" })
+vim.keymap.set("n", "<leader>fg", fzf_lua.live_grep, { desc = "Live grep" })
 vim.keymap.set("n", "<leader>fr", fzf_lua.oldfiles, { desc = "Recent files" })
 vim.keymap.set("n", "<leader>fh", fzf_lua.helptags, { desc = "Help tags" })
 vim.keymap.set("n", "<leader>fc", fzf_lua.commands, { desc = "Commands" })
