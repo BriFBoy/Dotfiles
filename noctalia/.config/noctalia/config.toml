@@ -63,7 +63,8 @@ color_2 = "secondary"
 show_when_idle = true
 
 [hooks]
-wallpaper_changed = "wal -i \"$NOCTALIA_WALLPAPER_PATH\""
+# zedwal-gen regenerates the Zed theme from the new palette.
+wallpaper_changed = "wal -i \"$NOCTALIA_WALLPAPER_PATH\"; zedwal-gen"
 
 [idle]
 behavior_order = ["lock", "screen-off", "lock-and-suspend"]
@@ -161,16 +162,8 @@ open_near_click_control_center = true
 source = "wallpaper"
 
 [theme.templates]
-builtin_ids = [
-  "btop",
-  "gtk3",
-  "gtk4",
-  "ghostty",
-  "hyprland",
-  "kcolorscheme",
-  "qt",
-]
-community_ids = ["pywalfox"]
+builtin_ids = ["btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt"]
+community_ids = []
 
 [wallpaper]
 directory = "~/Pictures/Wallpapers"
