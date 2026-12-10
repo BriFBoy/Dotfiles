@@ -8,5 +8,10 @@
     "label": "Aspire: run AppHost",
     "command": "aspire run",
     "reveal": "no_focus"
+  },
+  {
+    "label": "Aspire: run AppHost (pick profile)",
+    "command": "~/.config/zed/tasks/aspire-run.sh",
+    "reveal": "always"
   }
 ]
